@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario 4</title>
+    <style>
+        h1{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Formularios</h1>
+            <h2>Indice:</h2>
+                <nav>
+                    <ul>
+                        <li><a href="lenguajes.html" target="_blank">Primer Formulario</a></li>
+                        <li><a href="registro.html" target="_blank">Segundo Formulario</a></li>
+                        <li><a href="validacion.html" target="_blank">Tercer Formulario</a></li>
+                    </ul>
+                </nav>
+    </header>
+        <h2>Formulario 04 - Cursos</h2>
+    <form >
+        <fieldset>
+            <legend>Formulario de Inscripcion a un Curso</legend>
+                    <label for="Nombre">Nombre Completo</label>
+                    <input type="text" id="Nombre" name="Nombre" required>
+                <br><br>
+                    <label for="ApellidoP">Apellido Paterno</label>
+                    <input type="text" id="ApellidoP" name="ApellidoP" required>
+                <br><br>
+                    <label for="ApellidoM">Apellido Materno</label>
+                    <input type="text" id="ApellidoM" name="ApellidoM" required>
+                <br><br>
+                    <label for="DNI">Documento de Identidad:</label>
+                    <input type="text" id="DNI" name="DNI" pattern="[0-9]{8}" title="El DNI debe tener exactamente 8 dígitos" required>
+                <br><br>
+                    <label for="Correo">Correo Electronico:</label>
+                    <input type="text" id="Correo" name="Correo" placeholder="ejemplo@gmail.com" required>
+                <br><br>
+                    <label for="curso">Seleccione un curso:</label>
+                    <select name="curso" id="curso">
+                        <option value="DSOO">DSOO</option>
+                        <option value="IDWEB">IDWEB</option>
+                        <option value="C1V">CIV</option>
+                    </select>
+                <br><br>
+                    <label for="turno">Seleccione turno:</label>
+                    <input type="radio" id="mañana" name="turno" value="tarde">
+                        <label for="mañana">Mañana</label>  
+                    <input type="radio" id="tarde" name="turno" value="tarde">
+                        <label for="mañana">Tarde</label>
+                    <input type="radio" id="noche" name="turno" value="noche">
+                        <label for="mañana">Noche</label>
+                <br><br>
+                    <label for="Comentario">Comentarios adicionales:</label>
+                    <textarea name="comentarios" id="comentarios" placeholder="Escriba un Comentario"></textarea>
+                <br><br>
+                    <button type="submit">Enviar</button>
+                    <button type="reset">Restablecer</button>
+
+        </fieldset>
+    </form>
+</body>
+</html>
