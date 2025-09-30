@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario 3</title>
+    <style>
+        h1{
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Formularios</h1>
+            <nav>
+                <h2>Indice</h2>
+                    <ul>
+                        <li><a href="registro.html" target="_blank">Primer formulario</a></li>
+                        <li><a href="lenguajes.html" target="_blank">Segundo formulario</a></li>
+                        <li><a href="">Cuarto formulario</a></li>
+                    </ul>
+            </nav>
+    </header>
+        <h2>Formulario 03 - Validaciones</h2>
+    <form >
+        <fieldset>
+            <legend>Formulario de validaciones</legend>
+                <label for="Correo">Correo:</label>
+                <input type="text" name="Correo" id="Correo" placeholder="ejemplo@unsa.edu.pe" required>
+            <br><br>
+                <label for="Contraseña">Contraseña:</label>
+                <input type="password" name="Contraseña" id="Contraseña" pattern=".{6,12}" title="La contraseña debe tener entre 6 y 12 caracteres" required>
+            <br><br>
+                <button type="button">Registrarse</button>
+                <button type="reset">Borrar Datos</button>
+
+        </fieldset>
+    </form>
+</body>
+</html>
